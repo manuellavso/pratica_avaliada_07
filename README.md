@@ -62,7 +62,7 @@ src/
 Clone o repositório:
 
 ```
-git clone 
+git clone https://github.com/manuellavso/pratica_avaliada_07.git
 ```
 
 Entre na pasta:
